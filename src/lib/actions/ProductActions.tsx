@@ -1,6 +1,5 @@
 "use server";
 
-import { Prisma } from "@/generated/prisma";
 import { db } from "../prisma/db";
 import {
   productFormSchema,
